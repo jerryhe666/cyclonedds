@@ -43,6 +43,15 @@ install(
   DESTINATION "${CMAKE_INSTALL_EXAMPLESDIR}/throughput"
   COMPONENT dev)
 
+install(
+  FILES
+    logging/logging.c
+    logging/LoggingDemo.idl
+    logging/CMakeLists.txt
+    logging/readme.rst
+  DESTINATION "${CMAKE_INSTALL_EXAMPLESDIR}/logging"
+  COMPONENT dev)
+
 if (ENABLE_TYPELIB)
   install(
     FILES
@@ -78,6 +87,7 @@ endif ()
 add_subdirectory(helloworld)
 add_subdirectory(roundtrip)
 add_subdirectory(throughput)
+add_subdirectory(logging)
 if (ENABLE_TOPIC_DISCOVERY)
   add_subdirectory(listtopics)
   add_subdirectory(dynsub)

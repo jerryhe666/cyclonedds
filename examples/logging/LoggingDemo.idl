@@ -1,0 +1,9 @@
+module LoggingDemo
+{
+  struct Msg
+  {
+    @key
+    long id;
+    string text;
+  };
+};
